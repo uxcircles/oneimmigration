@@ -13,7 +13,7 @@ import re
 
 BUILD = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BUILD)
-V = "6"  # cache-bust: bump on every CSS/JS change
+V = "7"  # cache-bust: bump on every CSS/JS change
 
 # ------------------------------------------------------------------ facts
 # Source: oneimmigrationsolutions.com (home, about-us, contact-us, free-consultation-uk-visa,
